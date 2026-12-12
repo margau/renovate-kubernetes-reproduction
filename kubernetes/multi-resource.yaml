@@ -20,6 +20,6 @@ spec:
         app: example
     spec:
       containers:
-        - image: quay.io/keycloak/keycloak-operator:26.0.7
+        - image: quay.io/keycloak/keycloak-operator:26.8.2@sha256:7ba23aab4239e2f272e32cae7068f83c755e949339e7fd4fdada3a701f4379c1
           imagePullPolicy: Always
           
